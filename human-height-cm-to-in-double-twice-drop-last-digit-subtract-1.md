@@ -1,5 +1,5 @@
 ---
-title: Human height, cm to in: Double twice, drop last digit, subtract 1
+title: 'Human height, cm to in: Double twice, drop last digit, subtract 1'
 date: 2026-12-05
 tags: 
 - against-entropy
