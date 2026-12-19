@@ -21,16 +21,16 @@ to contemplate in my orb as
 [his essay on "leaky pipelines"](https://gwern.net/note/pipeline),
 aka log-normal distributions.
 
-The skulk: Say you're working on a Laravel web app.
+<span data-o="Leaky pipelines"></span>The skulk: Say you're working on a Laravel web app.
 You're about 90% sure you know how to start the app. You're
 80% sure you know how to handle the infra you'll need to
 get it online. And you're 70% sure you know how to get your
-first customer. What is your chance of successfully going
+first customer. <span data-o3="Three good odds make a coin flip"></span>What is your chance of successfully going
 from zero to first customer? 0.9 * 0.8 * 0.7 = a little over
 0.5. That's ... a lot less encouraging than any of the
 previous numbers, if you buy my multi-step modelling.
 
-Software estimation is such a mess in part because
+<span data-o="Why estimates go wrong"></span>Software estimation is such a mess in part because
 it has trouble recognizing that, at least,
 [just-in-time](https://www.johndcook.com/blog/2010/03/03/just-in-case-versus-just-in-time/)
 learning is at least *non-normally distributed*.
@@ -39,7 +39,7 @@ from Waterfall to Gantt charts to estimation practices,
 are on some level based around the idea that each individual
 step in the chain is bell-shaped: A process taking twice as
 long as it normally does might be 2 standard deviations out,
-aka in the bottom 2.5% of outcomes. But in a log-normal
+aka in the bottom 2.5% of outcomes. <span data-o3="Twice as long isn't rare"></span>But in a log-normal
 distribution, processes taking two, three, or five times as
 long are much more common, and this throws things into
 disarray. Some things happen much faster than usual - but
@@ -57,7 +57,7 @@ already be done by now". I'm not that optimistic, but
 I do think this leaky-pipeline approach can shed light
 on some more counterintuitive things about our industry.
 
-Such as the relentless emphasis, not only on relevant experience,
+<span data-o="Why employers want your exact stack"></span>Such as the relentless emphasis, not only on relevant experience,
 but on *knowing your specific tooling* when you apply to a given
 job. You and I might be hardcore enough computer geeks that we
 can pick up any language and be productive in it within a few
@@ -73,13 +73,13 @@ of paying a five- or six-figure sum for someone who's useless,
 you have very little ability to estimate as an employer
 yourself when they will become useful.
 
-Now what's really interesting about this theory is that
+<span data-o="Every new process starts leaky"></span>Now what's really interesting about this theory is that
 it suggests that **business processes that are normally-distributed
 are the exception, not the norm**, in a sense.
 *Every* new process a person has to undertake will have at
 least some phase which is dominated by learning. That's as
 true of web dev as it is of learning to operate the drive-thru
-at McDonald's. It takes a special kind of rigor to transform
+at McDonald's. <span data-o3="Routine takes practice"></span>It takes a special kind of rigor to transform
 that into an activity routine and repeatable enough that you
 get a long tail of normally-distributed, profitable activity.
 Again, this makes sense: I've been building Django and Hugo
@@ -91,7 +91,7 @@ already flowed through the leaky pipeline enough times
 to know how I like to approach most things. The instant I'm
 in new territory, we're back to the leaky pipeline. 
 
-It may be the case that academic,
+<span data-o="School may be different"></span>It may be the case that academic,
 [just-in-case](https://www.johndcook.com/blog/2010/03/03/just-in-case-versus-just-in-time/) 
 learning is less this way, because
 the actual things you need to learn is carefully plotted

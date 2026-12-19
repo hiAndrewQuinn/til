@@ -13,7 +13,7 @@ tags:
 ---
 
 
-Lua and Scheme occupy curiously similar places in my noggin, becuase my
+<span data-o="From TSV to Lua"></span>Lua and Scheme occupy curiously similar places in my noggin, because my
 primary use case for both has been as scripting languages embedded into other,
 larger projects. Lua of course is basically designed for this job, but it's
 a solid intermediate format to target even if you have no immediate intentions
@@ -34,7 +34,7 @@ local rules = {
 }
 ```
 
-This may not seem like a lot of work. It isn't. What you get in return is the
+<span data-o="You get a language for free"></span>This may not seem like a lot of work. It isn't. What you get in return is the
 ability to bring in a full programming language for anything you need *after*
 doing the translation. Want to validate your shiny new Lua config file? Easy:
 
@@ -69,7 +69,7 @@ It's easier to sell version controlling this to management if you need to,
 by the way. TSVs by all rights should be version controlled, but life has a
 funny way of getting in the way of that.
 
-Suppose you want to start nesting your data like in JSON, YAML or HCL. Lua is
+<span data-o3="Nesting works, too"></span>Suppose you want to start nesting your data like in JSON, YAML or HCL. Lua is
 pretty nice for that too:
 
 ```lua
@@ -103,7 +103,7 @@ Over time this starts to remind me more and more of `pf`, the DSL used for
 packet filtering and firewalls on the BSDs. I mean that with the highest
 praise.
 
-Obviously Scheme can represent these structures quite nicely as well, the
+<span data-o="Why not Scheme?"></span>Obviously Scheme can represent these structures quite nicely as well, the
 closest example being alists I suppose:
 
 ```scheme
@@ -126,13 +126,13 @@ closest example being alists I suppose:
         ((port . 5432) (proto . tcp) (label . "postgres"))))))
 ```
 
-However, in my experience, Lua is a bit easier to integrate into existing
+<span data-o3="Lua is easier to sell"></span>However, in my experience, Lua is a bit easier to integrate into existing
 brownfield work, and a *lot* easier to get developers to accept. Non-Blub
 programmers like yours truly get scared of the implicit power of Blub when
 we want something that is easy to grep through. Lua just looks like JSON with
 functions.
 
-How much do you have to pay in binary weight to embed Lua? Not a lot - 
+<span data-o="Small and easy to sandbox"></span>How much do you have to pay in binary weight to embed Lua? Not a lot - 
 [compiling Lua 5.5 from source](https://www.lua.org/start.html) weighs in at
 314 kilobytes as of today. What about the sandboxing story so some Roblox
 hacker doesn't `os.execute("rm -rf /")` your box? Turns out the guys behind

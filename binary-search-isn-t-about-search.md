@@ -8,7 +8,7 @@ tags:
 - todays-lucky-10000
 ---
 
-Suppose you're trying to track down a bug that appeared in a series of Git commits.
+<span data-o="Hunting a bug through commits"></span>Suppose you're trying to track down a bug that appeared in a series of Git commits.
 You've been idly keeping track of where this bug appears in your
 [lucky](https://github.com/not-an-aardvark/lucky-commit)
 commits by hand, while busy with other things. So far you've compiled this table:
@@ -33,7 +33,7 @@ downloaded locally, and all you remember is that your first commit was good, you
 commit was good but for reasons you don't understand, and *something* bad is probably
 still lurking in there. But where?
 
-It turns out this problem can be reframed as a common binary search of sorts.
+<span data-o="Easy to describe, hard to write"></span>It turns out this problem can be reframed as a common binary search of sorts.
 However, just because binary search is common
 does not mean it is at all *easy*.
 [Donald Knuth](https://en.wikipedia.org/wiki/Donald_Knuth)
@@ -43,13 +43,13 @@ himself comments:
 the details can be surprisingly tricky, and many good programmers have done it
 wrong the first few times they tried. --Donald Knuth, *The Art of Computer Programming, Second Edition, Volume 3: Sorting and Searching*, section 6.2.1, "Searching an Ordered Table"
 
-[Jon Bentley](https://en.wikipedia.org/wiki/Jon_Bentley_(computer_scientist)),
+<span data-o3="90% of professionals got it wrong"></span>[Jon Bentley](https://en.wikipedia.org/wiki/Jon_Bentley_(computer_scientist)),
 the writer of *Programming Pearls*, gave the task of writing an ordinary binary search,
 not even a variant, to a group of professional programmers at IBM, and found that *90%*
 of their implementations contained bugs. The most common one was apparently accidentally
 running into an infinite loop.
 
-Luckily, Bentley also gives us a structured way for us to think through these to get
+<span data-o3="Loop invariants fix that"></span>Luckily, Bentley also gives us a structured way for us to think through these to get
 much better results: The *loop* invariant.
 
 ## What is always true in the Badlands?
@@ -72,17 +72,17 @@ def bsearch(L, T):
   return -1 # nothing found.
 ```
 
-Instead of thinking about this sorted array as one loathsome beast, think about it
+<span data-o="Split the array in three"></span>Instead of thinking about this sorted array as one loathsome beast, think about it
 instead as the *combination of three subregions*: `L[0:l]`, `L[l:r]`, and `L[r:len(L)]`.
 (Python's indexing, which includes the left index but *not* the right index,
 is such that `L == L[0:len(L)] == L[0:l] + L[l:r] + L[r:len(L)]`.)
 
-Here's where things get interesting: Since we are the ones deciding how `l` and `r`
+<span data-o="Decide what is always true"></span>Here's where things get interesting: Since we are the ones deciding how `l` and `r`
 creep along, we can just *arbitrarily decide* that we never want an element in
 `L[0:l]` to be greater than or equal to `T` itself. And ditto for `L[r:len(L)]` and
 never containing anything that is *less* than or equal to `T`.
 
-Let's write these in as `assert` statements, for a laugh:
+<span data-o3="Write it down as asserts"></span>Let's write these in as `assert` statements, for a laugh:
 
 ```python
 def bsearch(L, T):
@@ -112,7 +112,7 @@ violated, we have a problem. And one interesting consequence of them
 being always true, is that they imply that if `T` is anywhere in the
 array at all, it has to be in `L[l:r]` -- it just won't fit anywhere else.
 
-Now. If `L[mid] < T`, what does that imply about the region `L[0:l]`?
+<span data-o="The invariants write the code"></span>Now. If `L[mid] < T`, what does that imply about the region `L[0:l]`?
 It implies we can *grow* this exclusionary zone of small-timers to
 encompass everything up to *and including* the `mid`point. Python's
 indexing then suggests we want to use

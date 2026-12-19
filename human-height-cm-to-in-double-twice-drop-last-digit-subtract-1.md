@@ -5,7 +5,7 @@ tags:
 - against-entropy
 ---
 
-I'm an American living abroad, which means the imperial
+<span data-o="Dividing by 2.54 is hard"></span>I'm an American living abroad, which means the imperial
 system was imprinted on my brain from an early age.
 I don't think natively in centimetres, and
 "just mentally divide by 2.54" is not something most
@@ -16,14 +16,14 @@ range of cm. So we can ballpark a much easier
 approximation, that gets you to within half an inch
 of just about anyone's height in inches.
 
-1. Take their height in cm (sy, 170 cm).
+1. <span data-o="The trick"></span>Take their height in cm (sy, 170 cm).
 2. Double it (340).
 3. Double it again (680).
 4. Drop the last digit (68).
 5. Subtract 1 (67).
 6. Your 170 cm man is about 67 inches, or 5 foot 7.
 
-For children below 80 cm or giants above 230 cm,
+<span data-o="Where it stops working"></span>For children below 80 cm or giants above 230 cm,
 this doesn't work as well. But for most of us it's
 pretty reliable.
 

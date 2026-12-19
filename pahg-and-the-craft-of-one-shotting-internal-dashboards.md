@@ -6,14 +6,14 @@ tags:
 ---
 
 
-I find a lot of my better ideas for projects come from taking concrete problems
+<span data-o="Solve it at work, then generalize"></span>I find a lot of my better ideas for projects come from taking concrete problems
 I bash my head against in the workplace, generalizing from them to find the right 
 shape of future solutions to use, and then building those general solutions in the
 hope that the amortized time spent pays off over the future decades of my career
 in terms of less time wasted, higher salaries earned, a more pleasant working
 environment, etc. 
 
-Even if they don't, it leaves a valuable breadcrumb trail of where
+<span data-o="Work you can show is capital"></span>Even if they don't, it leaves a valuable breadcrumb trail of where
 my interests and skillset lie for future potential employers, and gives me fodder
 for posts like this one. People who are already employed in
 software *vastly* underestimate the ROI on this very unique property of our industry.
@@ -34,21 +34,21 @@ Merely getting that snippet in front of your eyes has made me happy, thank you.
 
 ---
 
-The [PAHG template](https://github.com/hiAndrewQuinn/pahg-template), where PAHG
+<span data-o="The PAHG template"></span>The [PAHG template](https://github.com/hiAndrewQuinn/pahg-template), where PAHG
 stands for Pico.css, Alpine.js, HTMX, and Go, is an example of this.
-Everything about it is driven from the following constraints.
+<span data-o3="What I wanted from it"></span>Everything about it is driven from the following constraints.
 
 1. I want some kind of read-heavy, ideally read-only, dashboard.
 2. I want updates to be both live, and [speed-of-thought fast (~0.1 s)](https://andrew-quinn.me/modern-shell/).
 3. I want to compile everything down to a single binary I can just stick on a server I control somewhere. `nohup ./dashboard serve &` or bust!
 4. I *don't* want it to have a large maintenance cost. API key rotation should dominate the maintenance cost budget after initial deployment.
 
-These are not coincidentally needs that a lot of businesses have! To be honest
+<span data-o3="Try Excel first"></span>These are not coincidentally needs that a lot of businesses have! To be honest
 if you're in this position your best bet is usually mocking up the dashboard first
 in Excel and only turning it into an actual hosted web page if you really have to.
 But there are times where this might not be possible.[^2] 
 
-It turns out that all four of these components have a ton of information written
+<span data-o="LLMs happen to know all of it"></span>It turns out that all four of these components have a ton of information written
 about them on the Internet, especially HTMX and Go, and especially using HTMX and
 Go together. And this means that PAHG template is, almost unintentionally, a perfect
 springboard to hand off to an LLM and say "One shot a dashboard for me that collects

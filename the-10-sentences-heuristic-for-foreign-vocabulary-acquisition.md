@@ -11,7 +11,7 @@ tags:
 
     In order to learn a word, we need to come across it several times.
     It seems that the minimum amount of times we need to meet a word is
-    somehwere around 7 or 8 meetings, but it's very hard to put a figure
+    somewhere around 7 or 8 meetings, but it's very hard to put a figure
     on it.
 
     -- Paul Nation, [2020 Victorial University of Wellington](https://www.youtube.com/watch?v=FlJj8vpJxfE)

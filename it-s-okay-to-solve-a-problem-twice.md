@@ -20,7 +20,7 @@ Much more at the original post, including preemptive rebuttals to what
 I'm about to describe. This post is entirely about cataloguing my own
 error.
 
-I took this maxim, perhaps, a little too close to heart when I was
+<span data-o="The maxim I took to heart"></span>I took this maxim, perhaps, a little too close to heart when I was
 starting out as a software guy, 15-odd years ago. This is my
 apology to past me. Past me, I apologize.
 
@@ -30,7 +30,7 @@ interesting to me than the software developer path.
 A large part of that early reasoning was based on this maxim.
 I already knew I was smart enough to do whatever I needed to in my own
 code, if I absolutely had to.
-But if 3 lines of Awk could do faster and better what 30 lines of
+<span data-o3="Why write what Awk can do?"></span>But if 3 lines of Awk could do faster and better what 30 lines of
 my own rudimentary
 Python could, it just made sense for me to invest the one-time cost into
 learning enough Awk syntax to be dangerous. Especially when
@@ -41,7 +41,7 @@ things without even realizing these things had _already been done_,
 in much more advanced and robust ways, often by
 older more experienced people! How wasteful.
 
-Years passed, and my wasteful developer friends started to land
+<span data-o="My wasteful friends got paid"></span>Years passed, and my wasteful developer friends started to land
 contracts and full-time jobs on the backs of their shitty money-printing
 PHP code, while I languished in the austere beauty of the terminal.
 Later I realized to my dismay that some of these PHP slingers became
@@ -50,7 +50,7 @@ it in anger over and over and over again rather than in the sterile
 environment of writing their own non-networked, stateless little parsers
 and such.
 
-I made multiple errors in my thinking at this age.
+<span data-o="What I got wrong"></span>I made multiple errors in my thinking at this age.
 The most fundamental was simply an
 unwillingness to admit the _real_ reason I preferred computers
 to other hobbies like e.g. video games or reading
@@ -60,25 +60,25 @@ own sweet time, and then make a lot of money with later on.
 
 Had I been honest with myself on this point from the start,
 I would have been forced to admit:
-People won't pay you if you cannot demonstrate
+<span data-o3="Nobody pays for potential"></span>People won't pay you if you cannot demonstrate
 _overwhelming competence_ at solving the problems _they_ specifically
 care about. My approach did a terrible job of that. Nobody is going to
 believe you if you say "I have the world's most efficient software
 factory, now I just have to start making some software with it."
 
-To see why: Consider two job candidates, both alike in dignity.
+<span data-o="Two candidates, one prefix search"></span>To see why: Consider two job candidates, both alike in dignity.
 You ask them to build something simple, but non-trivial - say, a working
 prefix search. (I have learned
 [a lot](https://taskusanakirja.com/) about prefix search in the last
 few months.)
 
-One answers out the gate with a solution in Python or Go which actually
+<span data-o3="One builds a trie"></span>One answers out the gate with a solution in Python or Go which actually
 implements a trie. They walk through the code, ensuring that all the
 big-O notation looks correct. They whiteboard and run through a few
 tests by hand. Their solution needn't be perfect - they have demonstrated
 _overwhelming competence_ at the job you have asked them to do.
 
-The other says, "Uh, `grep "^prefix" file.txt`". Done." You counter that
+<span data-o3="The other reaches for grep"></span>The other says, "Uh, `grep "^prefix" file.txt`". Done." You counter that
 this isn't an acceptable solution. "We can make it faster if we need to
 by sorting the file and running `look "prefix" file.txt` instead, is
 that better[^1]?"
@@ -98,14 +98,14 @@ candidate 2 down for five minutes and explain to them how to construct
 a trie and expect them to be able to whip one up from scratch with no
 issues.
 
-Teenage me would have protested at this. "But one of these two
+<span data-o="Arguing with teenage me"></span>Teenage me would have protested at this. "But one of these two
 approaches is just _good engineering_. Why on Earth would we want to
 recreate an entire trie from scratch, that's such a waste of time!
 Millions of tries have been implemented all over the place, why not
 use one off the shelf!" This would have been a dodge. What he's really
 trying to say is, "No problem should have to be solved twice!"
 
-And adult me would have to respond, "No, it's okay to solve the same
+<span data-o3="Every problem is solved twice"></span>And adult me would have to respond, "No, it's okay to solve the same
 problem twice. In fact virtually every problem you have in your life
 right now is a problem people have had to solve twice, ten times, a
 million times in their lives prior. When to go to bed. What to eat for
@@ -131,7 +131,7 @@ Teenage me would have likely sat in silence for a while at this.
 "Until I make a mistake somewhere," he would have admitted. "I know I
 make a lot of mistakes."
 
-"If it's okay to solve the same problem twice, it's okay to make
+<span data-o="Mistakes are okay, too"></span>"If it's okay to solve the same problem twice, it's okay to make
 mistakes too."
 
 [^1]:

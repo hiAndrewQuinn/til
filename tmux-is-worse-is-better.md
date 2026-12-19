@@ -17,7 +17,7 @@ tags:
 is
 [i3](https://i3wm.org/)
 for your terminal.
-Oh, it's so much more than that, and I recently discovered with
+<span data-o="What tmux does"></span>Oh, it's so much more than that, and I recently discovered with
 some joy that it is installed by default on
 [OpenBSD](https://www.openbsd.org/),
 but its fundamental value add to any programmer who has to
@@ -30,11 +30,11 @@ and tmux or its spiritual grandfather
 [screen](https://www.gnu.org/software/screen/)
 are all you need.
 
-So it's always been interesting to me that a developer as
+<span data-o="Kitty's author hates it"></span>So it's always been interesting to me that a developer as
 seasoned as
 [Kovid Goyal](https://kovidgoyal.net/),
 developer of the ePub powerhouse calibre and
-my current teminal emulator of choice
+my current terminal emulator of choice
 [Kitty](https://sw.kovidgoyal.net/kitty/),
 has gone on record a number of times saying he is not a fan
 of tmux. He has 
@@ -45,7 +45,7 @@ of tmux. He has
 (I don't use remote persistence. I'm aware I'm a
 caveman.)
 
-And from the linked Git comment:
+<span data-o3="He says it adds overhead"></span>And from the linked Git comment:
 
 >[Terminal m]ultiplexers add unnecessary overhead, suffer from a complexity cascade, because they actually have to *translate* escape codes, modifying them in hackish ways to get them to work with their concepts of windows/sessions. [...] Energy/performance wise they are poison, every byte has to be parsed twice, once by the middleman and once by the terminal. And they act as a drag on the ecosystem as a whole, making it very hard to get any new features. [...] Terminals [themselves] are fine, certainly better than any other interface paradigm I have ever seen.
 
@@ -55,7 +55,7 @@ satisfied user of kitty at home, where I have the
 ability to tweak my environment to be exactly what 
 I want it to be.
 
-Therein lies the rub. At home, I run UNIX on my metal.
+<span data-o="But it's always there"></span>Therein lies the rub. At home, I run UNIX on my metal.
 At work, I use Windows. And so, the multiple times a
 day I find myself SSHing into one of our many, many
 quasi-embedded Linux boxes, I find myself typing out
@@ -67,13 +67,13 @@ of whatever funky terminal emulator I'm actually using
 to get the job done. Alacritty, Windows Terminal,
 whatever. 
 
-kitty has to run on what I'm remoting *from*.
+<span data-o3="From versus into"></span>kitty has to run on what I'm remoting *from*.
 tmux can work on what I'm remoting *into*. 
 And that makes
 all the difference.
 
-[Worse is better](https://en.wikipedia.org/wiki/Worse_is_better#New_Jerseay_style)
-is more of a product managment philosophy than a
+<span data-o="Worse is better"></span>[Worse is better](https://en.wikipedia.org/wiki/Worse_is_better#New_Jerseay_style)
+is more of a product management philosophy than a
 software philosophy, IMO, but it basically underlines
 the idea that whatever your software's killer app is,
 you want to get that *really* right for the most common
@@ -90,7 +90,7 @@ rare these days that I am doing such prolonged development
 work that I feel it's worth actually working in 
 such a VM. The perils of becoming a middle manager, alas.
 
-So, for the most part, I remote in directly
+<span data-o="We are missing out"></span>So, for the most part, I remote in directly
 from Windows. Which means I'm going to use tmux on
 my servers. Which is why I have `C-b %` and `C-b "`
 memorized and not ... *checks kitty docs* ... wait, 

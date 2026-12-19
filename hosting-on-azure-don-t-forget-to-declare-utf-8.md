@@ -12,7 +12,7 @@ For a long time after [moving my website from Netlify to Azure](https://andrew-q
 
 to `themes/minimum-viable-hugo/layouts/index.html` and `themes/minimum-viable-hugo/layouts/partial/head.html`. (There's probably a way to intimidate [Azure Static Web Apps](https://learn.microsoft.com/en-us/azure/static-web-apps/overview) into using UTF-8 by default too, but I didn't bother to look.)
 
-Amateur mistake, I know. What's more interesting is _why_, in an era where [UTF-8 is and *should be* everywhere](https://utf8everywhere.org/) anyway, Microsoft still refuses to default to this, setting UTF-16 Little Endian as the deafult in programs [as basic as Notepad](https://stackoverflow.com/a/13895033).
+Amateur mistake, I know. What's more interesting is _why_, in an era where [UTF-8 is and *should be* everywhere](https://utf8everywhere.org/) anyway, Microsoft still refuses to default to this, setting UTF-16 Little Endian as the default in programs [as basic as Notepad](https://stackoverflow.com/a/13895033).
 
 The answer is legacy. Microsoft has always been a business-first company, and a lot of business gets done in the CJK (Chinese-Japanese-Korean) character sets. So they actually hopped on the "ASCII isn't enough" bandwagon faster than most: Windows NT supported [something like](https://en.wikipedia.org/wiki/Universal_Coded_Character_Set) UTF-16LE since at least 1996. They didn't stop pushing UTF-16 actively until 2019!
 

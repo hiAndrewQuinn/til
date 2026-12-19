@@ -22,7 +22,7 @@ Earlier today on Hacker News
 with the explicit tagline "make little apps for you and your friends".
 I always like to see new projects in this vein.
 
-That's why I'd like to outline my alternative approach, which
+<span data-o="What you get"></span>That's why I'd like to outline my alternative approach, which
 
 - Works cross-platform and on mobile devices by default,
 - Doesn't require any app store tomfoolery,
@@ -30,17 +30,17 @@ That's why I'd like to outline my alternative approach, which
 - Gives you just enough data persistence to not get in your way, and
 - Is owned by you, forever.
 
-This is the stack I used to build
+<span data-o="The stack"></span>This is the stack I used to build
 [my diet checklist](https://hiandrewquinn.github.io/diet-checklist/),
 which I keep as a little icon on my phone's home page. 
 Here it is:
 
-- **An LLM**: That's right, this is vibe coding at its best. They basically all do a great job at generating basic web pages these days, so it's your pick of the litter; I use Gemini Pro because I'm a cheapskate.
-- **"Vanilla" JavaScript**: The code. It runs in every browser on the planet. LLMs are great at this. (Vanilla, here, just means don't bother with React, Vue, etc. They're great in larger projects, but for what we're doing you can get by pretty easily without them.)
-- **GitHub Pages**: This is where the real magic happens. Github Pages basically lets you put web pages online, for free, even ones with runnable JavaScript on them. A lot of engineering man-hours have gone into making this service available 24/7 no matter where you are in the world, and it's just *there* for you to *use* and likely will be in perpetuity because Github is already making plenty of money doing everything else Github does.
-- **localStorage**: Your web browser has a tiny, ~5 MB block of storage you can basically use to store whatever you want even after a web page reloads on you, if your website is coded to make use of it. This means you can do things like write checklists that remember what you had on them even several hours after you have already closed the page and returned back to it. localStorage is awesome and I can't believe more people don't use it for things like this.
+- <span data-o3="An LLM"></span>**An LLM**: That's right, this is vibe coding at its best. They basically all do a great job at generating basic web pages these days, so it's your pick of the litter; I use Gemini Pro because I'm a cheapskate.
+- <span data-o3="Plain JavaScript"></span>**"Vanilla" JavaScript**: The code. It runs in every browser on the planet. LLMs are great at this. (Vanilla, here, just means don't bother with React, Vue, etc. They're great in larger projects, but for what we're doing you can get by pretty easily without them.)
+- <span data-o3="GitHub Pages"></span>**GitHub Pages**: This is where the real magic happens. Github Pages basically lets you put web pages online, for free, even ones with runnable JavaScript on them. A lot of engineering man-hours have gone into making this service available 24/7 no matter where you are in the world, and it's just *there* for you to *use* and likely will be in perpetuity because Github is already making plenty of money doing everything else Github does.
+- <span data-o3="localStorage"></span>**localStorage**: Your web browser has a tiny, ~5 MB block of storage you can basically use to store whatever you want even after a web page reloads on you, if your website is coded to make use of it. This means you can do things like write checklists that remember what you had on them even several hours after you have already closed the page and returned back to it. localStorage is awesome and I can't believe more people don't use it for things like this.
 
-The loop is simple. First, you ask an LLM of your choosing to create an
+<span data-o="The loop"></span>The loop is simple. First, you ask an LLM of your choosing to create an
 `index.html` that does what you want. Make sure to specify to use localStorage
 for persistence if you don't want your entries getting wiped after you close the
 app for half an hour. Maybe also specify that you want it to be readable on
@@ -53,13 +53,13 @@ how it works.
 You'll probably discover little quirks you'd rather get changed. If you have
 some programming experience, you can probably dive into the `index.html` code
 itself and figure out what's going wrong - but no worries if you don't. Just go
-back to the LLM, desscribe your problem as clearly as possible, and ask for it
+back to the LLM, describe your problem as clearly as possible, and ask for it
 to fix this.
 
-You'll get a new `index.html`. Save, open in browser, test, repeat. That's the
+<span data-o3="Save, open, test, repeat"></span>You'll get a new `index.html`. Save, open in browser, test, repeat. That's the
 whole loop.
 
-When it looks good, sign up for an account on
+<span data-o3="Put it online"></span>When it looks good, sign up for an account on
 [Github.com](https://github.com/)
 and create a new repo there with some descriptive name for your app.
 Put the `index.html` in the new repo, exactly as it is.
@@ -83,7 +83,7 @@ Recap:
 Why write this all down? This seems like common knowledge for all of us
 software developers.
 
-Because I'm not *really* writing for software developers here. I'm writing for
+<span data-o="Who this is for"></span>Because I'm not *really* writing for software developers here. I'm writing for
 people who are *thinking about becoming* software developers - who are willing
 to get a bit into the weeds to get what they want, and who will be excited to 
 see they can get it essentially for free, so long as they don't need a backend

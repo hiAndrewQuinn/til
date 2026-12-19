@@ -14,14 +14,14 @@ tags:
 ---
 
 If you've been
-[following my posts](,./php-is-web-shell/)
+[following my posts](/posts/php-is-web-shell/)
 recently, you might have noticed that I've been working more and more with PHP
 lately. As someone who was curiously allergic to
 web dev as a teenager, it has been
 [a strangely healing experience](../php-and-web-dev-phobia/)
 for me. 
 
-I'd like to say it's because my experiments with
+<span data-o="Why PHP, not Django?"></span>I'd like to say it's because my experiments with
 [Laravel](https://laravel.com/),
 the only OSS work of which I can point to is testing
 [the Homestead VM's compatibility for Shell Bling Ubuntu](https://github.com/hiAndrewQuinn/shell-bling-ubuntu?tab=readme-ov-file#where-else-does-this-work),
@@ -41,7 +41,7 @@ and his triptych of tutorial books is even more true today than it was 3 years a
 I first dove into them. But PHP has one thing Python has never had, and, sadly, likely
 never will: **A totally braindead deployment cycle.**
 
-Seriously. You spin up a VM, install PHP and FastCGI, *maybe* nginx if you're feeling
+<span data-o="PHP: edit and reload"></span>Seriously. You spin up a VM, install PHP and FastCGI, *maybe* nginx if you're feeling
 frisky, and you're off to the races. You edit your `.php` files on the server directly
 and reload, and the changes appear *in real time* -- this is hot reloading before hot
 reloading! And, since the language is interpreted instead of compiled, in a pinch, you
@@ -52,7 +52,7 @@ with vanilla PHP, a cronjob, and `scp`, were you so inclined, you heartless bast
 Ultra-simple. Ultra-productive. I wish more (well, any) programming languages took the
 approach PHP does to building websites.
 
-At the opposite end to PHP on several spectrums, we have
+<span data-o="Go: copy one file"></span>At the opposite end to PHP on several spectrums, we have
 [Golang](https://go.dev/). And yet, despite being compiled, Go is, or can be,
 similarly deployed in an almost entirely braindead manner.
 The command flags
@@ -73,7 +73,7 @@ to Python in terms of ... well, basically everything, and so I'm much more
 comfortable picking up and using Go for anything which seems like it may be
 nontrivial (or not a web app!).
 
-But **Go is *miles* ahead of Python when it comes to packaging** thanks to this
+<span data-o="Python can't do either"></span>But **Go is *miles* ahead of Python when it comes to packaging** thanks to this
 design decision. It's a single binary! You can `scp` it to `/usr/bin`, and
 just *call* it, and it will *work*! No more aggravating `venv`s or `poetry`s
 or `pip install`s to worry about, which might not even exist in 5 years
