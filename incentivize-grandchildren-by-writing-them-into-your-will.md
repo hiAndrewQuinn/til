@@ -19,7 +19,7 @@ I think does this very elegantly, for a problem of some interest to me.
 
 I like this a lot. It makes it unambiguously clear where your priorities
 in the case of your untimely demise lie. It is also self-reinforcing;
-children of yours who have no children themselves will recieve less, 
+children of yours who have no children themselves will receive less, 
 but when it comes time to write their own wills, they won't have any
 children or grandchildren to bequeath to anyway. Children of yours who
 have many children themselves, perhaps inspired by this very policy,
@@ -50,7 +50,7 @@ to put what I really believed over the ~$1000 in gifts from friends and
 family I would have otherwise gotten. I was not materially *hurt* by
 not receiving that money, I was simply no better off than I would have
 been anyway. I left my second internship at State Street when I was 15
-becuase I saw half of the department I was interning for get laid off 
+because I saw half of the department I was interning for get laid off 
 in the first week and then got handed a stack of about 2000 papers to
 scan through by hand for errors. Again, I was not materially hurt, I
 just turned down the offer because the environment was not to my tastes.

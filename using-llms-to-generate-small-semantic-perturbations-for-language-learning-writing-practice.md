@@ -16,7 +16,7 @@ Still images of this GIF are at the bottom.
 Learning to read a language is mostly a game of getting massive quantities of 
 comprehensible input. Learning to *write* that same language is a whole 'nother
 ballgame. But, using the
-[4-quadrant Anki card setup from my earlier post](./the-language-learning-delta-anki-card-pattern.md),
+[4-quadrant Anki card setup from my earlier post](/posts/the-language-learning-delta-anki-card-pattern/),
 I think I'm finding more and more ways to make this as amenable to spaced
 repetition as possible.
 
@@ -167,7 +167,7 @@ Koira jahtaa oravaa puistossa.|Koira jahtaa oravaa metsässä.|The dog chases a 
 
 ![sentence-perturbations-20250704023632](https://github.com/user-attachments/assets/dfe8eef9-b193-4c79-b2c7-c10aac246dce)
 
-I'm not a linguistics researcher, just a spirited practicioner, otherwise I would seriously be looking
+I'm not a linguistics researcher, just a spirited practitioner, otherwise I would seriously be looking
 at what LLMs are doing in this regard in particular. The pedagogical effects of a machine that can immediately
 set your linguistic bones back into place every time you subluxate them are probably ones we are only beginning
 to see the true magnitude of.

@@ -14,7 +14,7 @@ tags:
 ---
 
 If you've been
-[following my posts](,./php-is-web-shell/)
+[following my posts](/posts/php-is-web-shell/)
 recently, you might have noticed that I've been working more and more with PHP
 lately. As someone who was curiously allergic to
 web dev as a teenager, it has been

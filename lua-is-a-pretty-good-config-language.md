@@ -13,7 +13,7 @@ tags:
 ---
 
 
-Lua and Scheme occupy curiously similar places in my noggin, becuase my
+Lua and Scheme occupy curiously similar places in my noggin, because my
 primary use case for both has been as scripting languages embedded into other,
 larger projects. Lua of course is basically designed for this job, but it's
 a solid intermediate format to target even if you have no immediate intentions

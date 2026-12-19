@@ -107,7 +107,7 @@ terminal-going life more fluid and fun.
     may be disappointed to find your first born project DOA.
 
 [^3]: Incidentally the original video format was one I've written before about under
-    ["speed paint videos for software installations"](/speed-paint-videos-for-github-project-installations/) -
+    ["speed paint videos for software installations"](/posts/speed-paint-videos-for-github-project-installations/) -
     a 30-second sped-up screen recording of the whole install, start to
     finish. As weird as it sounds I actually still think they might be 
     one of the highest-value-per-byte things you can put at

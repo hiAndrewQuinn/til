@@ -8,6 +8,6 @@ tags:
 - rustup
 ---
 
-[Apparently so.](https://www.haskell.org/ghcup/). [The resemblence is uncanny.](https://rustup.rs/)
+[Apparently so.](https://www.haskell.org/ghcup/). [The resemblance is uncanny.](https://rustup.rs/)
 
 I've apparently been out of the FP game too long, I thought Stack was the latest and greatest in abstracting over the toolchain.

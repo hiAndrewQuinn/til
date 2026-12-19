@@ -39,7 +39,7 @@ and walk them through **each and every command** they need to execute
 in order to get to a working install.
 
 Slowstarts emphasize **reproducibility over speed**, 
-**accessbility over convenience** (not all of us have Docker on the job,
+**accessibility over convenience** (not all of us have Docker on the job,
 or even know what it is), and
 **comprehensibility over magic**.
 - Because you are starting from a totally-fresh VM, you can present the

@@ -55,7 +55,7 @@ mark.
   *much* easier for me to tweak and maintain as time goes on.
 - **A website does not have to be dynamic to be useful.** Besides my
   nonstandard choice of programming language, I have to admit I've been
-  very pleased wth the tech stack I've stuck with otherwise. Hugo is
+  very pleased with the tech stack I've stuck with otherwise. Hugo is
   still my favorite tool for creating fast static websites from the
   ground up; I ate the one-time cost of actually
   figuring out what all of its files and variables did years ago, and

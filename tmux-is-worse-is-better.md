@@ -34,7 +34,7 @@ So it's always been interesting to me that a developer as
 seasoned as
 [Kovid Goyal](https://kovidgoyal.net/),
 developer of the ePub powerhouse calibre and
-my current teminal emulator of choice
+my current terminal emulator of choice
 [Kitty](https://sw.kovidgoyal.net/kitty/),
 has gone on record a number of times saying he is not a fan
 of tmux. He has 
@@ -73,7 +73,7 @@ And that makes
 all the difference.
 
 [Worse is better](https://en.wikipedia.org/wiki/Worse_is_better#New_Jerseay_style)
-is more of a product managment philosophy than a
+is more of a product management philosophy than a
 software philosophy, IMO, but it basically underlines
 the idea that whatever your software's killer app is,
 you want to get that *really* right for the most common

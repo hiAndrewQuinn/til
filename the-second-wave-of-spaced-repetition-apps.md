@@ -10,7 +10,7 @@ tags:
 ---
 
 
-[Spaced repetition](gwern.net/spaced-repetition)
+[Spaced repetition](https://gwern.net/spaced-repetition)
 has been around for a long time.
 If you've never heard the term before, it's best described as
 *flashcards on timers*.

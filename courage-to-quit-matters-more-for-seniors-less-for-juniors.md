@@ -102,5 +102,5 @@ that you first have the courage to go for it.
 
 
 
-[1]: Given that I was reading *TAoCP* and *SICP*, however, I probably still
+[^1]: Given that I was reading *TAoCP* and *SICP*, however, I probably still
      would have made the code cleaner than I should have.

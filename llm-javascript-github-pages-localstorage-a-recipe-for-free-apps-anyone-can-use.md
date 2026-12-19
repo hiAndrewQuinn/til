@@ -53,7 +53,7 @@ how it works.
 You'll probably discover little quirks you'd rather get changed. If you have
 some programming experience, you can probably dive into the `index.html` code
 itself and figure out what's going wrong - but no worries if you don't. Just go
-back to the LLM, desscribe your problem as clearly as possible, and ask for it
+back to the LLM, describe your problem as clearly as possible, and ask for it
 to fix this.
 
 You'll get a new `index.html`. Save, open in browser, test, repeat. That's the

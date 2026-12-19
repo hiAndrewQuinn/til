@@ -61,6 +61,6 @@ I successfully take from the wrongdoer", which ... doesn't play nicely with
 suing for principle rather than profits.
 
 But consider an alternative scenario, like one where you make the source code
-for your product availabe, but for viewing or understanding purposes only.
+for your product available, but for viewing or understanding purposes only.
 A bounty might well pay off handsomely in this scenario indeed.
 

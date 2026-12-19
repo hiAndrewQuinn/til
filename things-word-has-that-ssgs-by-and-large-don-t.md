@@ -17,7 +17,7 @@ Disclaimer: Most of these make little sense in an Internet medium anyway.
 
 - An *index*. An index simply lists the terms and topics discussed in a document, along with the pages they are listed on.
 - A *glossary*. Could be as simple as a CSV file of terms and definitions, or as complex as a whole extra `glossary/` folder. 
-- Related: A "Acronyms and Abbreviations" section. Even moreso than the last, this could be a simple CSV.
+- Related: A "Acronyms and Abbreviations" section. Even more so than the last, this could be a simple CSV.
 - A built-in *site-wide search* function. Word gets around this by having everything open at once.
 - A *list of tables*. Huge if you want your dead-trees books to match your shiny new website.
 - A *list of figures*. Ditto.

@@ -85,7 +85,7 @@ It's not impossible by any means, but you need to have a C toolchain set
 up per targeted platform, including Windows, and that's not complexity
 anyone wants to have to deal with.
 And most of the more
-interesting libraries require CGo, including, notoriously, the libaries
+interesting libraries require CGo, including, notoriously, the libraries
 which let one use SQLite.
 
 Except... There *is* at least one high quality SQLite driver that does
@@ -189,7 +189,7 @@ pretty hard along some axis before you run into any
 of this. I have never experienced anything remotely like what has been
 described here, and I'm pretty close to the modal use case for a SQLite
 deployment: I have some data, I want people to be able to access it
-reasonbly fast, and I don't want to make my life hard. If that sounds
+reasonably fast, and I don't want to make my life hard. If that sounds
 like you, hop aboard the Golang Express.
 
 
@@ -201,7 +201,7 @@ to realize this kind of design pattern is absolutely everywhere in
 Dr. Hipp's work. It is much easier to implement a tiny virtual machine
 first, and then use that as a gastric band of sorts, than it is to try
 and naively write direct SQLite to Windows file system functions,
-then SQLite to Linux file system functions, etc. I belive Dr. Hipps's
+then SQLite to Linux file system functions, etc. I believe Dr. Hipps's
 background before SQLite was in building these very kinds of VMs, and
 so he's very good at it. It also explains why people working on really
 weird platforms like FreeRTOS [still love it](https://sqlite.org/selfcontained.html):

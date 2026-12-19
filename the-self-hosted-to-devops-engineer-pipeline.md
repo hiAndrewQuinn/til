@@ -28,7 +28,7 @@ Self-hosters remind me a lot of the sysadmins of yore, who mostly ended
 up in the profession because they just *couldn't help* but mess around with
 their underlying computing machine until they knew all kinds of weird
 nooks and crannies within it. I trace my own lineage in software
-deveopment back to the day my parents finally purchased a Dell laptop
+development back to the day my parents finally purchased a Dell laptop
 and a 300 Kbps Internet connection (residential wiring in Boston left
 something to be desired), and promptly broke the Windows registry and
 installed Ubuntu without them ever realizing anything had changed.

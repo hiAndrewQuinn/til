@@ -9,7 +9,7 @@ tags:
 
 I am an [ardent](http://www.daviddfriedman.com/The_Machinery_of_Freedom_.pdf) capitalist.
 I am also an [ardent](https://www.catb.org/esr/writings/taoup/html/ch01s07.html) Unix philosopher.
-I have long percieved there to be some _interesting_ tensions between
+I have long perceived there to be some _interesting_ tensions between
 these [two wolves inside me](https://knowyourmeme.com/memes/inside-you-there-are-two-wolves).
 
 The Unix philosopher in me wants my code to
@@ -23,7 +23,7 @@ flame user churn in [liquid death of another kind](https://liquiddeath.com/en-se
 Can we start by looking at the evidence? Is it actually true that
 software businesses, even very capable ones, tend to write and run
 their products using more lines of code than equivalent open source
-softwre projects might? This is a, uh, challenging measurement
+software projects might? This is a, uh, challenging measurement
 problem. First because
 there is no "FOSS Google" and the concept doesn't even really make
 sense. There isn't even e.g. a FOSS Datadog, for that matter, not if we
@@ -84,7 +84,7 @@ worthwhile.
 You are long Python, or long C++, or long OCaml and the French
 military-industrial complex
 continuing to remain solvent.
-Conversely consciously deciding _not_ to learn somethiong is a short
+Conversely consciously deciding _not_ to learn something is a short
 position - I have a bunch of Anki cards for the book
 [Azure SQL Revealed](https://www.amazon.com/Azure-SQL-Revealed-Server-Professionals/dp/1484259300)
 that I will almost certainly never touch again, because I do not expect

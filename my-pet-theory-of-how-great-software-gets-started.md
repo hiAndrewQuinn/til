@@ -29,7 +29,7 @@ who take an explicit interest in the software itself. No longer just a means to
 an end, but an end in itself. Oh, yeah, baby, it's scenes and sub-scenes all
 the way down.
 
-Beyond the power users' sub-sub-scene is an often absolutely miniscule little
+Beyond the power users' sub-sub-scene is an often absolutely minuscule little
 vanguard of *hackers*. This isn't really hacking in the
 [ESR sense](https://www.catb.org/~esr/faqs/hacker-howto.html),
 although the two groups have hella overlap. No, the group I'm talking about are

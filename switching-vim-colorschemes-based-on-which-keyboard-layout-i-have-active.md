@@ -54,7 +54,7 @@ fi
 ```
 
 Studying or not,
-I basically always have Vim open somehwere in my field of vision.
+I basically always have Vim open somewhere in my field of vision.
 This turns out to be a very useful extra way to cut down on error rates, 
 like when I mean to type `ö` instead of `;`.
 

@@ -1,7 +1,7 @@
 # Today I Learned (TIL)
 
 I learn a lot of new things every day. At some point I decided I wanted to have
-a public record of some of them, so I wrote a [shell script](./til.fish) to let
+a public record of some of them, so I wrote a [shell script](https://github.com/hiAndrewQuinn/til/blob/main/til.fish) to let
 me open a terminal, type `til`, and immediately jot down whatever little tidbit
 I just came across. This repo is the result of that.
 

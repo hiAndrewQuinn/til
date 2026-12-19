@@ -8,7 +8,7 @@ tags:
 - linux
 ---
 
-I've discovered one big downside of [putting `systemd` times into `~/.config/systemd/user/`][1]: They stop running when you log out.
+I've discovered one big downside of [putting `systemd` times into `~/.config/systemd/user/`](/posts/user-facing-services-and-timers-with-systemd/): They stop running when you log out.
 
 Two ways around this problem:
 

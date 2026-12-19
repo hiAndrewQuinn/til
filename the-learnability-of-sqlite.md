@@ -47,7 +47,7 @@ Partly it's because I aspire to
 [never learn things I don't intend to remember forever](https://andrew-quinn.me/how-i-learn-things).
 Those Anki cards from Owens's book are still in rotation for
 me to this day. SQLite's sheer ubiquity, famous commitment to
-backwards compatibility, public domin status, and
+backwards compatibility, public domain status, and
 [use by the Library of Congress as an archival format](https://www.loc.gov/preservation/resources/rfs/format-pref-summary.html)
 put it in a class of its own when it comes to 
 "tools I can learn and use for the rest of my life". But to
@@ -68,7 +68,7 @@ You can even run Django on top of it! It will get out of your
 way while you are learning to do big kid stuff.
 
 SQLite slots into my head now at this sweet spot of featurefulness
-and percieved (*percieved*) complexity that few technologies
+and perceived (*perceived*) complexity that few technologies
 do. It's true that you can get some nice latency advantages
 by running it server-side, and deployment is simplified 
 in some fundamental ways too.

@@ -14,7 +14,7 @@ tags:
 ---
 
 
-1. First get a working script. "Hey GPT-4, write me a ChatGPT script that does <X>."
+1. First get a working script. "Hey GPT-4, write me a ChatGPT script that does \<X\>."
 2. Manually check over the script and iterate until it's giving me what I want.
 3. "Now wrap the script into a [`click`](https://click.palletsprojects.com/en/8.1.x/) command-line interface." I almost always specify to use an `--input` flag and an `--output` flag.
 4. If the data it's working with is human-readable, "Make it so that if `--input` is not specified, it reads data from stdin."
