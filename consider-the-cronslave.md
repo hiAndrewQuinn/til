@@ -19,7 +19,7 @@ tags:
 ---
 
 
-As a nerdy, working-class kid who grew up in the 1990s, knowing what time it
+<span data-o="A machine that keeps time"></span>As a nerdy, working-class kid who grew up in the 1990s, knowing what time it
 actually was was a luxury I rarely had access to before I was 12 or so and my 
 parents finally got an Internet connection with its attendant link to the 
 Network Time Protocol. If you had told me I could have not just a watch but an
@@ -31,7 +31,7 @@ entire *machine* that
 
 I would have had to substantially revise my Christmas wishlist.
 
-Such technology is ubiquitous today, of course. Many computer programs called 
+<span data-o="Cron already does this"></span>Such technology is ubiquitous today, of course. Many computer programs called 
 'daemons' seek rent on your precious electrons in exchange for granting you
 unique powers and abilities, and this was both one of the earliest and one of 
 the most powerful such abilities to emerge. The best-known of these programs
@@ -44,18 +44,18 @@ can give you - but the terms "cron", "cronjob" and "crontab" escaped
 containment long ago and are now used to refer to this general class of
 daemonic entities.
 
-A **cronslave**, then,
+<span data-o="What a cronslave is"></span>A **cronslave**, then,
 is simply a personal computer you keep running more or less 24/7
 for the primary purpose of running cronjobs.
 It is a term which springs Athena-like out of the head of childhood me.
 There are [many, many services](https://news.ycombinator.com/item?id=34056812)
 which will host cronjobs for you for free, but `cron` itself is a mercifully
-slim program, and a $50 Raspberry Pi will happily run dozens or even hundreds
+<span data-o3="A $50 Raspberry Pi will do"></span>slim program, and a $50 Raspberry Pi will happily run dozens or even hundreds
 of cronjobs for you in parallel for years to come.
 
-The possibilities of what you might want to actually do with your cronslave are
+<span data-o="What to do with one"></span>The possibilities of what you might want to actually do with your cronslave are
 limited only by your imagination. Shell scripting *used* to be a bottleneck, but
-LLMs turn out to be a perfect use case for bashing (heh) out 50-100 line
+<span data-o3="LLMs write the scripts now"></span>LLMs turn out to be a perfect use case for bashing (heh) out 50-100 line
 scripts complete with logging and error handling.
 Want phone notifications? Put a `curl` to
 [ntfy.sh](https://ntfy.sh/),
@@ -71,7 +71,7 @@ How about automating a backup with
 or its less civilized cousin
 [rclone](https://en.wikipedia.org/wiki/Rclone)?
 
-Consider setting up a cronslave. It's easier than you think, and you would be
+<span data-o="Mastery of time for 50 cents"></span>Consider setting up a cronslave. It's easier than you think, and you would be
 surprised how many things become easier when you have a tiny always-on box
 sipping 50 cents of electricity a year in exchange for *mastery of time*.
 For what it's worth, I run

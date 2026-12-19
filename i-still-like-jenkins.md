@@ -19,7 +19,7 @@ to help you build your software faster and with
 less hassle, there was the humble,
 open source
 [Jenkins](https://www.jenkins.io/).
-Or perhaps I should say is: Jenkins is still actively
+<span data-o="Still around, still useful"></span>Or perhaps I should say is: Jenkins is still actively
 maintained to this day, and has actually been in use
 in basically every single place I have worked since
 graduating from high school, although not everyone
@@ -29,10 +29,10 @@ But *I* like Jenkins a great deal. Probably due to it
 being open source, and having an embedded sandboxed
 implementation of
 [something kind of 2:1-ways between Java and Python](https://groovy-lang.org/),[^groovy]
-I am aware of no CI/CD system out there that truly
+<span data-o3="The most flexible CI I know"></span>I am aware of no CI/CD system out there that truly
 gets you as much flexibility as Jenkins does.
 
-But - and I think this is key - Jenkins is *complex*,
+<span data-o3="Complex, but it costs nothing"></span>But - and I think this is key - Jenkins is *complex*,
 at least as complex as the actual build jobs you are
 trying to orchestrate. You are very well served by just
 racking up hours in the cockpit with any CI/CD system,
@@ -43,7 +43,7 @@ VMs you run it on. At least for me, this rock bottom
 price means I'm a lot more willing to get weird and
 experimental with it.
 
-Where would I recommend someone who has never used Jenkins
+<span data-o="Start with multibranch pipelines"></span>Where would I recommend someone who has never used Jenkins
 before get started? 
 The official
 [Docker container](https://hub.docker.com/r/jenkins/jenkins/)
@@ -56,7 +56,7 @@ Multibranch Pipelines mean that
 ephemeral build job, and these will be disabled or deleted
 as the PRs complete or the branches disappear from remote.
 
-From there it's mostly a game of figuring out what you
+<span data-o3="Add a Jenkinsfile"></span>From there it's mostly a game of figuring out what you
 actually want your various repositories to do. Start by
 taking a handful of jobs and creating
 [`Jenkinsfile`](https://www.jenkins.io/doc/book/pipeline/jenkinsfile/) files in them. This is what the Multibranch
@@ -93,7 +93,7 @@ pipeline {
 }
 ```
 
-Once you get to the point where you're starting to copy and
+<span data-o="Share what repeats"></span>Once you get to the point where you're starting to copy and
 paste the same Jenkinsfile, or the same file with only minor
 variations, it's time to factor it out into a
 [Jenkins Shared Library](https://www.jenkins.io/doc/book/pipeline/shared-libraries/),
@@ -105,7 +105,7 @@ so that instead you can just use
 standardNpmPipeline()
 ```
 
-Jenkins' sophistication kind of has, like, stages of
+<span data-o="Then automate the jobs, too"></span>Jenkins' sophistication kind of has, like, stages of
 enlightenment to it,[^enlightenment] and by the time you are moving your
 own pipelines into a centralized versioned repo you're
 starting to get up there in rank. But you can go so much
@@ -157,7 +157,7 @@ organizationFolder('my-company-github-org') {
 }
 ```
 
-And then from there, if even the mere act of providing a Jenkinsfile
+<span data-o3="A default for every repo"></span>And then from there, if even the mere act of providing a Jenkinsfile
 bums you out, you can again use the Job DSL plugin (this time in concert with the
 [Remote Jenkinsfile Provider plugin](https://plugins.jenkins.io/remote-file/))
 to define a default Jenkinsfile that every repo without its own Jenkinsfile
@@ -192,7 +192,7 @@ projectFactories {
 }
 ```
 
-As always, assume I have gotten one thing subtly and intentionally wrong with these code snippets for pedagogical purposes. Totally not that I was too lazy on a Saturday to pull down a Jenkins Docker image at home and stress test them myself. Regardless I do hope that I have given you some idea of the level of *control* Jenkins offers, the thrill of automating the automations that can at its best only be matched by a game like *[Factorio](https://www.factorio.com/)*.[^factorio] I have always liked software that rewards the player for their time investment, and Jenkins is up there with the best of them in that department.
+<span data-o="It's a bit like Factorio"></span>As always, assume I have gotten one thing subtly and intentionally wrong with these code snippets for pedagogical purposes. Totally not that I was too lazy on a Saturday to pull down a Jenkins Docker image at home and stress test them myself. Regardless I do hope that I have given you some idea of the level of *control* Jenkins offers, the thrill of automating the automations that can at its best only be matched by a game like *[Factorio](https://www.factorio.com/)*.[^factorio] I have always liked software that rewards the player for their time investment, and Jenkins is up there with the best of them in that department.
 
 --
 [^groovy]: I mean this affectionately. Groovy will let you write code that *looks* like Java but with the breezy dynamic typing and closure-fu of Python; it will also let you write code that does neither side any favors. Inside a Jenkins pipeline you also have to contend with the [CPS transformation](https://www.jenkins.io/doc/book/pipeline/cps-method-mismatches/), which serializes your script's continuation so a build can survive a controller restart - elegant in concept, occasionally cursed in practice.

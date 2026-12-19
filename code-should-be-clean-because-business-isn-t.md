@@ -9,18 +9,18 @@ tags:
 
 I am an [ardent](http://www.daviddfriedman.com/The_Machinery_of_Freedom_.pdf) capitalist.
 I am also an [ardent](https://www.catb.org/esr/writings/taoup/html/ch01s07.html) Unix philosopher.
-I have long perceived there to be some _interesting_ tensions between
+<span data-o="Two wolves inside me"></span>I have long perceived there to be some _interesting_ tensions between
 these [two wolves inside me](https://knowyourmeme.com/memes/inside-you-there-are-two-wolves).
 
-The Unix philosopher in me wants my code to
+<span data-o3="The Unix philosopher wants simple"></span>The Unix philosopher in me wants my code to
 be as simple and flexible as possible, and - not always, but often -
 to minimize the number of lines of code I need to sling to solve a
-given problem.[^1] The capitalist in me wants to cover as many edge
+given problem.[^1] <span data-o3="The capitalist wants everything"></span>The capitalist in me wants to cover as many edge
 cases as possible, make every transition as smooth as possible, and
 apply as much napalm to the fire of user acquisition and douse its twin
 flame user churn in [liquid death of another kind](https://liquiddeath.com/en-se/products/mountainwater). What to do?
 
-Can we start by looking at the evidence? Is it actually true that
+<span data-o="Does business need more code?"></span>Can we start by looking at the evidence? Is it actually true that
 software businesses, even very capable ones, tend to write and run
 their products using more lines of code than equivalent open source
 software projects might? This is a, uh, challenging measurement
@@ -33,7 +33,7 @@ although there are many good FOSS competitors that all do different
 things in the same space
 (check out [lnav](https://lnav.org/) if you haven't, it's great).
 
-Second because large companies have no reason to actually make that
+<span data-o3="The numbers are hard to find"></span>Second because large companies have no reason to actually make that
 number public.
 The best I found was when
 [the ACM reported in 2016](https://research.google/pubs/why-google-stores-billions-of-lines-of-code-in-a-single-repository/)
@@ -44,7 +44,7 @@ its code base in the billions.
 So that's at least one data point in favor that, yes, businesses tend
 to use "more" lines of code... Kinda... Not really.
 
-Let's instead just use the plain old evidence of our senses.
+<span data-o3="Our own senses say yes"></span>Let's instead just use the plain old evidence of our senses.
 If nothing else, at least the ways we will be blind to the elephant will
 be reflective of the parts we're closest to. Those are the important
 parts to understand for our day-to-day.
@@ -61,7 +61,7 @@ something in, and... You get my point. These companies exist. One of my
 favorite suppliers at my dayjob sounds like he works like this. They're
 not the norm, though.
 
-Here is my synthesis. Business is _inexorably_ messy. As soon as you
+<span data-o="Business is always messy"></span>Here is my synthesis. Business is _inexorably_ messy. As soon as you
 start trying to sell something, you enter into a competitive dynamic,
 and iterated game theory is notoriously hard to wring one-size-fits-all
 solutions out of, so just imagine how hard, like, reality must be.
@@ -71,13 +71,13 @@ to market faster and/or at lower cost. You cannot predict these
 situations in advance, you just know they are common and maybe even the
 norm.
 
-Planning accordingly: If you _walk into_
+<span data-o="So start out simple"></span>Planning accordingly: If you _walk into_
 the free market bloodbath with tools that _themselves_ are simple and
 flexible, you give yourself a massive advantage. In essence you have
 bought yourself the freedom to be messier, at a future date,
 when actual money is on the line.
 
-Or equivalently: Any time you bother to learn something
+<span data-o="Learning is a bet, too"></span>Or equivalently: Any time you bother to learn something
 you are implicitly making a bet on the future, that having this
 knowledge reside in your skull rather than in books or tractata will be
 worthwhile.

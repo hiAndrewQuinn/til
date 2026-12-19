@@ -11,7 +11,7 @@ tags:
 
 
 [Spaced repetition](https://gwern.net/spaced-repetition)
-has been around for a long time.
+<span data-o="Flashcards on timers"></span>has been around for a long time.
 If you've never heard the term before, it's best described as
 *flashcards on timers*.
 an algorithm such as 
@@ -24,7 +24,7 @@ to show you the flashcard again before you below, say,
 a 90% chance of getting it right the next time,
 and then schedules the flashcard for a new day.
 
-Crucially, this length of time *increases* with consecutive
+<span data-o3="The waits get longer"></span>Crucially, this length of time *increases* with consecutive
 successful reviews - if you see "apple" and correctly answer 
 "🍎", it will show you the apple / 🍎 card again 2 days later,
 then if you get it right again it might show it to you 2 *weeks*
@@ -36,7 +36,7 @@ your 7th and 8th reviews, you will actually *see* the word "apple"
 in real life and think "Ah! 🍎!". Spaced repetition software systems
 don't usually try to explicitly model this extra 'review'.
 
-Spaced repetition is really cool. It has been a cornerstone of my
+<span data-o="It's how I learn everything"></span>Spaced repetition is really cool. It has been a cornerstone of my
 life for over a decade now. It's how I got a perfect score on my
 abstract algebra final in college. It's how
 [my wife relearned high school math to place into university herself](https://news.ycombinator.com/item?id=39053047).
@@ -50,12 +50,12 @@ my little set of handcrafted flashcards on timers.
 Virtually all of my slow but steady Finnish language acquisition has
 been carried on this beast of burden in some way, shape or form.
 
-[Anki](https://apps.ankiweb.net/) is my weapon of choice for such
+<span data-o="Anki is for power users"></span>[Anki](https://apps.ankiweb.net/) is my weapon of choice for such
 activities. It's a big complicated program, with big complicated
 features, and enough generality that I can basically throw anything I
 come my way at it and turn it to some use. This is exactly what I want
 from a power user perspective. 
-It is **the opposite of what normal people want.** Normal people do not
+<span data-o3="Normal people want something made for them"></span>It is **the opposite of what normal people want.** Normal people do not
 want to hone the timeless art of writing good flashcards. Normal people
 do not want to experiment over months or even years with just the right
 way to remember whatever it is they're trying to wrap their head around.
@@ -63,7 +63,7 @@ Normal people want something
 **custom built for their exact learning needs**. I call apps like this
 "second wave" spaced repetition systems (SRSs).
 
-[Duolingo](https://blog.duolingo.com/spaced-repetition-for-learning/)
+<span data-o="The second wave"></span>[Duolingo](https://blog.duolingo.com/spaced-repetition-for-learning/)
 gets a lot of flak in the language learning community, but they
 absolutely get what it means to be a second wave SRS.
 [They do actual research](https://research.duolingo.com/papers/settles.acl16.pdf)
@@ -78,7 +78,7 @@ US medical school flashcard decks that suggests to me they eventually will
 want to move to their own bespoke platform now that they've achieved
 product-market fit.
 
-There is no good reason to think Anki in all its immensely powerful
+<span data-o="Every subject has a structure"></span>There is no good reason to think Anki in all its immensely powerful
 generality has actually hit the Pareto frontier of optimal retention
 *for any given subject*, even if it is close to the Pareto frontier
 for retention in general. Latent within any subject is a hidden
@@ -94,7 +94,7 @@ for a reason - you need to know the answer to
 subquestion (a) if you want to be able 
 to easily answer (b) and (c)! 
 
-So it's not hard for me to imagine a future
+<span data-o="An app for every subject"></span>So it's not hard for me to imagine a future
 where every school subject has a handful of best in class, dedicated
 online web apps, that track you down to the millisecond and keystroke,
 extracting *hundreds* of features about how you are actually going about

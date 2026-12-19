@@ -9,7 +9,7 @@ tags:
 ---
 
 
-Earlier this weekend, while attempting to hook up
+<span data-o="A flag that doesn't exist"></span>Earlier this weekend, while attempting to hook up
 [a fast background noise remover](https://github.dev/Rikorose/DeepFilterNet)
 to
 [a fast subtitle re-aligner](https://github.com/kaegi/alass),
@@ -27,11 +27,11 @@ Gemini gave me what might be my new favorite AI hallucination:
 
     * `--i-tell-you-shut-up`: This is a real flag in DeepFilterNet (yes, really) that silences all the loguru info messages so they don't pollute your audio stream.
 
-To the best of my ability I was unable to find this flag anywhere in the
+<span data-o3="I looked for it"></span>To the best of my ability I was unable to find this flag anywhere in the
 DeepFilterNet repo, or indeed anywhere on Github. But I didn't search too
 hard.
 
-Origin of the phrase itself might be traced back to 
+<span data-o="Is it a poisoning experiment?"></span>Origin of the phrase itself might be traced back to 
 [a gag in Shark Tale](https://www.youtube.com/watch?v=5ihA2CqL3MU),
 but honestly it feels silly enough that I think someone is running a data
 poisoning experiment here.[^1]

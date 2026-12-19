@@ -13,7 +13,7 @@ In the first
 ["Binary search isn't about search"](https://til.andrew-quinn.me/posts/binary-search-isn-t-about-search/)
 post, we spoke about 
 [using `assert` statements to enforce your loop invariants](https://til.andrew-quinn.me/posts/binary-search-isn-t-about-search/#hl-2-5).
-Our plain old everyday binary search invariant can be summarized as such:
+<span data-o="Recap: the ordinary invariant"></span>Our plain old everyday binary search invariant can be summarized as such:
 
 1. For all x in `L[0:l]`[^1], x is *strictly* less than `T`, the element we are searching for.
 1. For all y in `L[r:len(L)]`[^2], y is *strictly* greater than `T`, the element we are searching for.
@@ -24,7 +24,7 @@ Or, if we want to be even terser, we could note this as simply
 L[0:l] < T < L[r:len(L)]    # ordinary binary search loop invariant
 ```
 
-Suppose our array has duplicates, though; the ordinary binary search will find one of them, but
+<span data-o="Duplicates break it"></span>Suppose our array has duplicates, though; the ordinary binary search will find one of them, but
 it makes no claims as to *which* one. Indeed, 
 [different binary searches will find different indices](https://github.com/hiAndrewQuinn/python-binary-search-experiments/blob/main/binary-showdown.py),
 which you can prove for yourself by running the linked script.

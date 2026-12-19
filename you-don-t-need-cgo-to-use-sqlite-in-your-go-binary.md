@@ -16,7 +16,7 @@ At least not for most use cases. You can just use
 [modernc.org/sqlite](https://pkg.go.dev/modernc.org/sqlite#section-readme)
 instead as your SQLite driver.
 
-For people who aren't in the Go know, "pure" Go programs are trivially
+<span data-o="One machine, every platform"></span>For people who aren't in the Go know, "pure" Go programs are trivially
 easy to compile cross-platform to all the major platforms by default.
 You read that right - you can just `go build` a single Windows 
 executable, Mac executable, and Linux executable *on the same machine*
@@ -45,7 +45,7 @@ This was the real reason I chose Go over Python for
 I wanted to be able to give Windows users a single `.exe` they could
 just *run* and have work out of the box. 
 
-Go has a lot of neat tricks like this up its sleeve. Simon Willison 
+<span data-o3="Ship your data inside it"></span>Go has a lot of neat tricks like this up its sleeve. Simon Willison 
 of Django, Datasette and `llm` fame talks often about the
 [Baked Data architectural pattern](https://simonwillison.net/2021/Jul/28/baked-data/):
 
@@ -78,7 +78,7 @@ release for Go. The best cross-compilation programming language paired
 with the best cross-platform GUI framework? Seems like a match made in
 heaven to me.[^1])
 
-Back to the point. As soon as you start using dependencies
+<span data-o="CGo ruins that"></span>Back to the point. As soon as you start using dependencies
 which require [CGo](https://go.dev/wiki/cgo), that trivial
 cross-platform compile-ability goes out the window. 
 It's not impossible by any means, but you need to have a C toolchain set
@@ -88,7 +88,7 @@ And most of the more
 interesting libraries require CGo, including, notoriously, the libraries
 which let one use SQLite.
 
-Except... There *is* at least one high quality SQLite driver that does
+<span data-o="Except for this driver"></span>Except... There *is* at least one high quality SQLite driver that does
 *not* require CGo. This property was so surprising when I came across
 it I had to call it out in a comment:
 
@@ -121,7 +121,7 @@ reports
 
 >\[https://gitlab.com/cznic/sqlite, which as far as I can tell is the package's primary repo\] \[is n\]ot 100% drop-in though. I’ve hit some snags around VFS \[virtual file system\] support.
 
-The VFS (Virtual File System) in SQLite is an abstraction layer that 
+<span data-o="Unusual file systems"></span>The VFS (Virtual File System) in SQLite is an abstraction layer that 
 lets the SQLite engine interact with the underlying storage system.[^2]
 It's a key part of what makes SQLite so portable and flexible. Think of 
 it as a pluggable backend for file I/O.
@@ -138,7 +138,7 @@ game in town even here. I've heard good things about
 which uses WASM instead to bypass the CGo requirement. Some people have
 reported they actually get *better* performance with this plugin.
 
-If you're actually getting bottlenecked on the raw numbers, it might
+<span data-o="Raw speed"></span>If you're actually getting bottlenecked on the raw numbers, it might
 be worth swapping out to this. That hasn't been an issue for me with
 `tsk` since it's about as edge compute latency optimized as you can get,
 so I can't attest to it from personal experience. I'm not sure how much
@@ -148,14 +148,14 @@ numbers maintained by Modern C, but they don't show a clear winner to
 me, so in practice I would just worry about that bridge when I get to
 it.
 
-Permissible Excuse #3 is if you are really paranoid. And if you don't 
+<span data-o="Being really paranoid"></span>Permissible Excuse #3 is if you are really paranoid. And if you don't 
 have something like
 [Litestream](https://litestream.io/)
 set up for backing up your SQLite database in case something goes
 wrong. 
 
 My understanding is that
-the Modern C library is actually a *transpilation* of the SQLite C
+<span data-o3="It's a translated library"></span>the Modern C library is actually a *transpilation* of the SQLite C
 library to Go - that is to say, the author cast some
 [heavy wizardry](https://www.catb.org/jargon/html/H/heavy-wizardry.html)
 to actually convert the SQLite code itself into a Go-acceptable format.
@@ -182,7 +182,7 @@ a situation so that you aren't trying to hotwire a moving car by hitting
 the gas tank with a shovel.
 
 
-I mention all of this to cover my bases,
+<span data-o="Most of us are fine"></span>I mention all of this to cover my bases,
 lest you walk away thinking this is a perfect panacea. It is merely an
 almost-perfect panacea. You have to drive your use case
 pretty hard along some axis before you run into any

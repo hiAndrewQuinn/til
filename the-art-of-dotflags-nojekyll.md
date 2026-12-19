@@ -10,15 +10,15 @@ tags:
 
 This weekend I've been ~~procrastinating~~ playing the long game by getting some nice workflows set up for my [TIL content repository](https://github.com/hiAndrewQuinn/til) and its associated [website](https://github.com/hiAndrewQuinn/til-site) (cf [Context](#context), below). If all goes well, by the time I hit `:wq` on this TIL, it should invisibly trigger 2 Git commits, a Hugo build, and then appear on the site fully-birthed.
 
-One of the more interesting patterns I noticed was the [`.nojekyll` empty file](https://github.blog/2009-12-29-bypassing-jekyll-on-github-pages/) which I had to build to get GH Pages to stop tussling with my Hugo Action for turf. `.nojekyll` is *technically* a dotfile, but it doesn't actually contain any content - its mere existence is enough to change behavior. And that makes their existence a really interesting [design affordance](https://en.wikipedia.org/wiki/Affordance) offered to us developers by the filesystems we use every day but rarely think about.
+<span data-o="An empty file that does something"></span>One of the more interesting patterns I noticed was the [`.nojekyll` empty file](https://github.blog/2009-12-29-bypassing-jekyll-on-github-pages/) which I had to build to get GH Pages to stop tussling with my Hugo Action for turf. `.nojekyll` is *technically* a dotfile, but it doesn't actually contain any content - its mere existence is enough to change behavior. And that makes their existence a really interesting [design affordance](https://en.wikipedia.org/wiki/Affordance) offered to us developers by the filesystems we use every day but rarely think about.
 
-Some other examples I've seen:
+<span data-o="Other examples"></span>Some other examples I've seen:
 
 - `.gitkeep` is [by long convention](https://stackoverflow.com/a/8418403) often created inside of folders which we want to exist in Git, but which have nothing in them yet. `.gitkeep` doesn't actually need any text at all in it.
 - Two of the projects I lead [at work](https://www.teleste.com/) use empty dotfiles in `/etc/opt` called things like `is_sheared` and `is_god` to perform some pretty wide-sweeping visual changes on system startup. It's a little hacky, but it's also really easy to explain (and script around): "If this file exists and you reboot the device, it starts in God mode."
 
 
-I propose calling these kinds of files **dotflags**, to make it explicit that they are intended to be explicitly empty (or at best that their content is irrelevant). It's worth noticing as well that **all 3 examples are hacks** to varying degrees -- 2 of them come from the needs of for-profit corporations, and one of them is a hack by people who just want to keep a directory structure in Git and get on with their day.
+<span data-o="Let's call them dotflags"></span>I propose calling these kinds of files **dotflags**, to make it explicit that they are intended to be explicitly empty (or at best that their content is irrelevant). It's worth noticing as well that **all 3 examples are hacks** to varying degrees -- 2 of them come from the needs of for-profit corporations, and one of them is a hack by people who just want to keep a directory structure in Git and get on with their day.
 
 
 

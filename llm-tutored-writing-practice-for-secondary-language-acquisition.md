@@ -11,7 +11,7 @@ tags:
 ---
 
 
-Language learning for the contemporary adult learner can be broken down roughly
+<span data-o="Four skills, one at a time"></span>Language learning for the contemporary adult learner can be broken down roughly
 into four highly correlated, but distinct, skillsets.
 
 |                      | Passive understanding | Active production |
@@ -19,21 +19,21 @@ into four highly correlated, but distinct, skillsets.
 | The written word     | Reading               | Writing           |
 | The spoken word      | Listening             | Speaking          |
 
-You may know from [my FOSS software](https://finbug.xyz/) that I have been
+<span data-o3="I could read, but not order pizza"></span>You may know from [my FOSS software](https://finbug.xyz/) that I have been
 learning Finnish for the past 4 years or so. For the first few years I pretty
 much focused exclusively on reading comprehension, as I consider that to be the
 easiest quadrant to skill up in first. This focus put me in the interesting
 position for some time of being able to read most YA fiction and tax documents 
 while being unable to order a pizza for myself on the phone.
 
-Between 2021 and 2025, new "large *language* model" technologies 
+<span data-o="LLMs can tutor writing"></span>Between 2021 and 2025, new "large *language* model" technologies 
 emerged, and my native speaker wife has informed me that they
 generate quite good Finnish by now. This has opened up a powerful new writing
 technique for skilling up in active *writing*, not just reading, using the same
 [spaced repetition flashcard based software](https://apps.ankiweb.net/)
 I love so much.
 
-The technique is quite simple:
+<span data-o3="The technique"></span>The technique is quite simple:
 
 1. Add a system prompt for your LLM to turn it into a sentence tutor. (I will
    put mine at the end of this post. It works quite well.)
@@ -54,7 +54,7 @@ The technique is quite simple:
 
 ---
 
-Here are some screenshots of the loop in action. First I open the two side by side:
+<span data-o="The loop in action"></span>Here are some screenshots of the loop in action. First I open the two side by side:
 
 ![image](https://github.com/user-attachments/assets/29ad4af6-ccf2-4d90-8a6e-411283200259)
 
@@ -66,12 +66,12 @@ specifically - I substitute "vene", the generic word for boat.
 
 ![image](https://github.com/user-attachments/assets/8614add8-4c72-47b8-8212-79f2f0ddbcb6)
 
-I hit enter. To my surprise, yksityinen was right - but ranna, the word next to it,
+<span data-o3="A wrong word, caught"></span>I hit enter. To my surprise, yksityinen was right - but ranna, the word next to it,
 was wrong! It should have been ranta, with a T.
 
 ![image](https://github.com/user-attachments/assets/de9a6cc3-8164-4d0e-ab93-4502cfa7f697)
 
-I try again. I still can't bring to mind what "rowboat" would mean. LLMs are great at
+<span data-o3="Making up a word for rowboat"></span>I try again. I still can't bring to mind what "rowboat" would mean. LLMs are great at
 this kind of semantic search, so I make up a word that vaguely fills the space -
 ponnistusvene, a fake Finnish word that connotes "pushing boat".
 
@@ -96,13 +96,13 @@ semantically - just in a more formal register. And that's fine by me, for now.
 
 ---
 
-The first few times you do this it will likely be considerably harder than you
+<span data-o="It's hard, and that's the point"></span>The first few times you do this it will likely be considerably harder than you
 might expect if you haven't been aggressively practicing active production. You
 need to get a lot of little things correct to produce a truly natural-sounding
 sentence in *any* language. **Don't give up! The difficulty is a sign you're
 learning!**
 
-My experience having used this technique for about a month now is that it has
+<span data-o3="A month in, I speak more"></span>My experience having used this technique for about a month now is that it has
 rapidly and dramatically improved my ability to move all those passive reading
 skills I've been grinding XP on into active production. I find myself speaking
 Finnish around the house probably 4-5 times more often now than I did before,

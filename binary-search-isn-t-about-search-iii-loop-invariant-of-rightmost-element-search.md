@@ -17,7 +17,7 @@ L[0:l] < T < L[r:len(L)]    # ordinary binary search loop invariant
 L[0:l] < T <= L[r:len(L)]   # leftwise binary search loop invariant
 ```
 
-Let's complete the triptych. Take a wild guess what invariant we use for *rightmost* element binary search:
+<span data-o="Weaken the left side instead"></span>Let's complete the triptych. Take a wild guess what invariant we use for *rightmost* element binary search:
 
 ```python
 L[0:l] <= T < L[r:len(L)]   # rightwise binary search loop invariant

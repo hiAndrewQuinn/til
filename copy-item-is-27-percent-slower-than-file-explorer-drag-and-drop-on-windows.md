@@ -35,7 +35,7 @@ In table form:
 | `robocopy` (with `/MT:32`) | ~25 MBps | -78\% |
 | `rsync` (WSL 2) | ~13 MBps | -88\% |
 
-I feel like I'm losing my mind. 
+<span data-o="I feel like I'm losing my mind"></span>I feel like I'm losing my mind. 
 
 It all started innocently enough with a misconfigured NAS.
 I've been making some investments into the homelab recently,
@@ -48,14 +48,14 @@ home, and what's more, I've actually *seen* `rsync` copy files
 from my NAS to my Debian daily driver at 100+ MBps quite
 regularly.
 
-But even after I un-mis-configured the NAS, I was
+<span data-o3="rsync on WSL crawled"></span>But even after I un-mis-configured the NAS, I was
 surprised to find that `rsync` on Windows Subsystem for
 Linux pulled in data at a paltry 9 MBps, for an ideal use
 case (one large file). Removing the `-z` compression flag
 moved us up by 30-50%, which is commendable, but not the
 order of magnitude increase I was doubtfully hoping for.
 
-Was something wrong with the connection? 
+<span data-o3="Drag and drop flew"></span>Was something wrong with the connection? 
 Getting up from the
 [strandmon](https://www.ikea.com/fi/fi/cat/strandmon-sarja-57217/)
 would have required physical movement, so instead I just
@@ -64,7 +64,7 @@ share, and just Ctrl-C Ctrl-V'd it onto my desktop - and
 I was immediately hitting 111-112 MBps again! There goes
 that theory. The calls are coming from inside the house.
 
-I don't have much occasion to use these skills these days,
+<span data-o="robocopy was slower still"></span>I don't have much occasion to use these skills these days,
 but I actually became a somewhat proficient PowerShell user and
 Windows admin back in my first job. My curiosity was fully
 piqued by this point so I busted out Old Reliable -
@@ -94,7 +94,7 @@ where they were last left off, so a few `date && robocopy`
 and Ctrl+C's later, I had a pretty reliable estimate 
 of... 25 MBps. 
 
-My jaw just about hit the floor, reader. It was here I began
+<span data-o3="One-fifth of doing it by hand"></span>My jaw just about hit the floor, reader. It was here I began
 to realize that something was rotten in the state of Denmark.
 You probably shouldn't be launching 10- or 100-hour long copy
 jobs between Windows machines in the first place
@@ -114,7 +114,7 @@ assume that WSL comes shipped with sane defaults that don't
 decimate my network connection because I didn't set the MTU
 to 1337 by hand or what have you.
 
-These days Windows also comes with a very nice `ssh` and
+<span data-o="sftp did better"></span>These days Windows also comes with a very nice `ssh` and
 `sftp` client out of the box, and this is where I could feel
 my heart beating a little faster, because in my day to day
 work now `sftp` is actually my preferred method of shuttling
@@ -129,7 +129,7 @@ time or slowdown. That... shouldn't feel convincing to anyone
 who gives it more than 15 seconds of thought, but we all live
 with our eyes wide shut at times.
 
-I had one last thing to test, PowerShell's good old fashioned
+<span data-o="Copy-Item came closest"></span>I had one last thing to test, PowerShell's good old fashioned
 `Copy-Item`. Those of us with a Unix background more or less
 assume, without looking into it too deeply, that good old
 fashioned `cp` is about as fast as you can get for things
@@ -139,7 +139,7 @@ focused on, well, making copies as fast as possible. Surely
 `Copy-Item` would work the same way and be close to parity
 with File Explorer, right?
 
-Alas. While it was the fastest of the bunch otherwise,
+<span data-o3="Still 27% slower"></span>Alas. While it was the fastest of the bunch otherwise,
 `Copy-Item` still topped out at an average 82 MBps when it 
 came to copying the file from the NAS's network drive to
 my local filesystem. I have to say, this was the most
@@ -150,7 +150,7 @@ they are, still making poor bedraggled sysadmins pay a
 speed tax for trying to do their work in a minimally sane
 way. 
 
-There are, to my knowledge, no scripting options at
+<span data-o="Nothing scriptable keeps up"></span>There are, to my knowledge, no scripting options at
 all on Windows that come close to the fearsome power of
 File Explorer's copy and paste out of the box. I hope you
 never have to use this knowledge, but if you do, may your

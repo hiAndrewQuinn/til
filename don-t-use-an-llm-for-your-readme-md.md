@@ -19,15 +19,15 @@ Rocky Linux 8 and up,
 [WSL (Windows Subsystem for Linux)](https://learn.microsoft.com/en-us/windows/wsl/),
 and so on.
 
-But while I feel the project is in a much more advanced state than it
+<span data-o="My best project stopped growing"></span>But while I feel the project is in a much more advanced state than it
 was four or five months ago after all that hardening and robustness work, I haven't
 seen much extra marginal uptake or additional stars on GitHub as a result. I think
-the reason is actually quite simple: **I replaced the README** with a
+<span data-o3="I had replaced the README"></span>the reason is actually quite simple: **I replaced the README** with a
 much drier one, driven by LLMs (Large Language Models), and people
 (correctly!) read that as a negative signal of care compared to the
 previous one.[^1]
 
-Here is [the old README.md](https://github.com/hiAndrewQuinn/shell-bling-ubuntu/tree/0a6f36723d774cce13da4c2759f0582b8c9b08b9),
+<span data-o="The old one was worse on paper"></span>Here is [the old README.md](https://github.com/hiAndrewQuinn/shell-bling-ubuntu/tree/0a6f36723d774cce13da4c2759f0582b8c9b08b9),
 all hand-authored. Technically speaking, it documents an objectively
 worse version of the code. You need to run three or four commands, not
 one. I didn't check SHA256 (Secure Hash Algorithm, 256-bit) sums, which
@@ -36,9 +36,9 @@ popular in 2023, but it sure is a big deal in Supply Chain Hell 2026.[^2]
 You need to *close and reopen* your terminal! Several times!!
 On and on the list goes.
 
-But it has *personality*, and that doesn't show through nearly as well in
+<span data-o="But it had personality"></span>But it has *personality*, and that doesn't show through nearly as well in
 [the new README.md](https://github.com/hiAndrewQuinn/shell-bling-ubuntu).
-The new one is... dry. There's no video.[^3] There are no odd little
+<span data-o3="The new one is dry"></span>The new one is... dry. There's no video.[^3] There are no odd little
 jokes or flashes of inspiration from yours truly. The point of the
 project is to make using the shell a *joyous act* for developers mostly
 on the newer, younger side of things. The new README instead feels like
@@ -48,7 +48,7 @@ folks I talk to at my day job, who actually care[^4] about things like
 risk management and say words like "procurement" with a meaning behind
 them.
 
-I consider this a misstep as a steward of this tiny convenience project
+<span data-o="I'm going to fix it"></span>I consider this a misstep as a steward of this tiny convenience project
 of mine. When I have some time I think I'll step through the README.md
 and try to make it more obvious *why* Shell Bling Ubuntu might make your
 terminal-going life more fluid and fun.

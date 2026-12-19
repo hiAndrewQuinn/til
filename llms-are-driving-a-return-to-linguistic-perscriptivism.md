@@ -9,7 +9,7 @@ tags:
 [Lingusitic prescriptivism](https://en.wikipedia.org/wiki/Linguistic_prescription)
 has been out of vogue for some time now. 
 
-When you imagine
+<span data-o="Why prescriptivism fell out of favor"></span>When you imagine
 the proverbial school teacher exchange,
 
     You: Can I use the bathroom?
@@ -24,7 +24,7 @@ And[^1] for good reason: it's easy to take someone speaking
 and use *your* ignorance of its rules as a lever to
 dehumanize. 
 
-But what if the actual source of lingusitic
+<span data-o="What if the machine drifts?"></span>But what if the actual source of lingusitic
 drift isn't a human at all? What if it's simply the emergent
 property of a fantastically addictive technology sucking
 up the hearts and minds of impressionable youths everywhere,
@@ -32,11 +32,11 @@ quietly bending everything it prints in their native
 language to be *just a bit* more like English, or maybe
 Mandarin Chinese?
 
-This thought crosses my mind every time I see an exchange
+<span data-o="&quot;You need a real tutor&quot;"></span>This thought crosses my mind every time I see an exchange
 on some language-learning subreddit where native speakers
 of the language decry the output of the machine as riddled
 with errors. That is probably true given their own standards.
-But communication did successfully occur in most of these
+<span data-o3="But they were understood"></span>But communication did successfully occur in most of these
 cases between the human subject actually conversing with the
 LLM. You often hear classist apologetics deployed
 as well: "Oh, the 20 dollar a month digital Aristotle
@@ -45,7 +45,7 @@ What you need is to employ a tutor, who likely costs closer
 to 20 dollars an *hour*. Poor silly poor. Don't you know
 that's the only way to acquire *true* fluency?"
 
-Aesthetically speaking I get why the invasion of the
+<span data-o="The machine helps more than it hurts"></span>Aesthetically speaking I get why the invasion of the
 machine god at the end of history changing the very words
 your children will speak and how they speak them is 
 horrifying. 
@@ -60,7 +60,7 @@ we are in any position to start griping that the migrant
 who learned competent A2 level LLM-flavored English / French / 
 [Icelandic](https://openai.com/index/government-of-iceland/)
 in two years instead of three just didn't try hard enough.
-You understand them. They understand you. Their kids will
+You understand them. They understand you. <span data-o3="Their kids will do even better"></span>Their kids will
 also likely acquire your L1 faster on the margin a 
 decade or two from now, and they'll probably master it to an
 even deeper level on average than people a generation before

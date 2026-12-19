@@ -13,7 +13,7 @@ Still images of this GIF are at the bottom.
 ![output-sentence-perturbations](https://github.com/user-attachments/assets/3022e8c0-81db-4aa6-9af4-72b26ad6aebc)
 
 
-Learning to read a language is mostly a game of getting massive quantities of 
+<span data-o="Writing is harder than reading"></span>Learning to read a language is mostly a game of getting massive quantities of 
 comprehensible input. Learning to *write* that same language is a whole 'nother
 ballgame. But, using the
 [4-quadrant Anki card setup from my earlier post](/posts/the-language-learning-delta-anki-card-pattern/),
@@ -24,7 +24,7 @@ One thing I've been experimenting with with surprising success is the idea of
 using LLMs to generate "semantic perturbations" on sentences I already "know"
 how to write, where "know" = "have in active review in Anki", for our purposes.
 
-Imagine a sentence you know how to write, say, "What a nice day today." Around
+<span data-o="Start from a sentence you know"></span>Imagine a sentence you know how to write, say, "What a nice day today." Around
 that sentence, in semantic space, are many very similar valid sentences, such as
 
 - "What a lovely day today."
@@ -36,7 +36,7 @@ An intermediate language learner would probably understand how to read all four
 sentences. But they may have trouble *producing* the last one or two without
 the right kind of practice.
 
-Now suppose we gave the learner a series of exercises instead, that looked like:
+<span data-o3="Change it one step at a time"></span>Now suppose we gave the learner a series of exercises instead, that looked like:
 
 1. Take the sentence "What a nice day today.", and modify it so that the adjective
    is more heartfelt and saccharine. *Answer: What a **lovely** day today.*
@@ -48,7 +48,7 @@ Now suppose we gave the learner a series of exercises instead, that looked like:
    end to make it clear you are the subject of ire of a particular loathsome
    beastie. *Answer: "What a horrible night **to have a curse.***
 
-The important thing isn't the exact series of transformations, of course. 
+<span data-o3="The path is what matters"></span>The important thing isn't the exact series of transformations, of course. 
 It's merely to get the learner to get comfortable walking through the garden of 
 forking paths that is actually producing the language themselves. One can start
 with very small semantic perturbations - a different adjective here, a different

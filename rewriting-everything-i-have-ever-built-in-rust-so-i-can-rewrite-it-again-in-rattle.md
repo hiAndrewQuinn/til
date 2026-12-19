@@ -11,8 +11,6 @@ tags:
 - formal-verification
 ---
 
-{{< outline >}}
-
 > Beware of bugs in the above code; I have only proved it correct, not tried it.
 >
 > — [Donald Knuth](https://www-cs-faculty.stanford.edu/~knuth/faq.html)
