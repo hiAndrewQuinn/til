@@ -19,7 +19,7 @@ into four highly correlated, but distinct, skillsets.
 | The written word     | Reading               | Writing           |
 | The spoken word      | Listening             | Speaking          |
 
-<span data-o3="I could read, but not order pizza"></span>You may know from [my FOSS software](https://finbug.xyz/) that I have been
+<span data-o3="I could read, but not order pizza"></span>You may know from [my FOSS software](https://finnish.andrew-quinn.me/) that I have been
 learning Finnish for the past 4 years or so. For the first few years I pretty
 much focused exclusively on reading comprehension, as I consider that to be the
 easiest quadrant to skill up in first. This focus put me in the interesting
