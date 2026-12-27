@@ -1,7 +1,6 @@
 ---
 title: Passphrases that let you mess up a little
 date: 2026-12-27
-draft: true
 tags:
 - security
 - data-structures-and-algorithms
