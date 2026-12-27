@@ -8,6 +8,7 @@ tags:
 
 <div id="typos">
 <style>
+@scope (#typos) {
 #typos { margin: 1em 0; font-family: var(--font-body); color: var(--text); }
 #typos label { display: block; font: bold 1rem/1.3 var(--font-heading); color: var(--heading); }
 #typos textarea, #typos button {
@@ -49,6 +50,7 @@ tags:
 }
 #typos mark.wrong { background: var(--heading); text-decoration: line-through; }
 #typos .packet { width: 10%; height: 3px; background: var(--link); }
+}
 </style>
 <label>Generated passphrase<textarea rows="2" readonly></textarea></label>
 <label>Your attempt<textarea rows="2" maxlength="150" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea></label>
