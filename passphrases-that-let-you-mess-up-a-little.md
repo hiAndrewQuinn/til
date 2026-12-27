@@ -9,14 +9,14 @@ tags:
 <div id="typos">
 <style>
 @scope (#typos) {
-#typos { margin: 1em 0; font-family: var(--font-body); color: var(--text); }
-#typos label { display: block; font: bold 1rem/1.3 var(--font-heading); color: var(--heading); }
-#typos textarea, #typos button {
+:scope { margin: 1em 0; font-family: var(--font-body); color: var(--text); }
+:scope label { display: block; font: bold 1rem/1.3 var(--font-heading); color: var(--heading); }
+:scope textarea, :scope button {
   border: 1px solid var(--rule);
   border-radius: 0;
   box-shadow: none;
 }
-#typos textarea {
+:scope textarea {
   display: block;
   box-sizing: border-box;
   width: 100%;
@@ -27,29 +27,29 @@ tags:
   background: var(--bg);
   resize: vertical;
 }
-#typos textarea[readonly] { background: var(--code-bg); border-color: var(--rule-soft); }
-#typos button {
+:scope textarea[readonly] { background: var(--code-bg); border-color: var(--rule-soft); }
+:scope button {
   padding: .45rem .8rem;
   font: bold 1rem/1.4 var(--font-heading);
   background: var(--heading);
   color: var(--bg);
   cursor: pointer;
 }
-#typos button:hover { background: var(--link); }
-#typos button:disabled { background: var(--dim); cursor: wait; }
-#typos :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
-#typos output { display: block; margin-top: .5rem; color: var(--dim); overflow-wrap: anywhere; }
-#typos .repair { font: 1rem/1.8 var(--font-mono); color: var(--text); }
-#typos .repair > span { display: inline-block; max-width: 100%; }
-#typos mark {
+:scope button:hover { background: var(--link); }
+:scope button:disabled { background: var(--dim); cursor: wait; }
+:scope :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+:scope output { display: block; margin-top: .5rem; color: var(--dim); overflow-wrap: anywhere; }
+:scope .repair { font: 1rem/1.8 var(--font-mono); color: var(--text); }
+:scope .repair > span { display: inline-block; max-width: 100%; }
+:scope mark {
   display: inline-block;
   vertical-align: bottom;
   overflow: hidden;
   color: var(--bg);
   background: var(--link);
 }
-#typos mark.wrong { background: var(--heading); text-decoration: line-through; }
-#typos .packet { width: 10%; height: 3px; background: var(--link); }
+:scope mark.wrong { background: var(--heading); text-decoration: line-through; }
+:scope .packet { width: 10%; height: 3px; background: var(--link); }
 }
 </style>
 <label>Generated passphrase<textarea rows="2" readonly></textarea></label>
