@@ -8,7 +8,7 @@ tags:
 
 <div id="typos">
 <style>
-@scope (#typos) {
+@scope {
 :scope { margin: 1em 0; font-family: var(--font-body); color: var(--text); }
 :scope label { display: block; font: bold 1rem/1.3 var(--font-heading); color: var(--heading); }
 :scope textarea, :scope button {
